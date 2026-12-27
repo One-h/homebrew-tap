@@ -1,9 +1,9 @@
 cask "pulse-hub" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.26"
-  sha256 arm:   "ee52b4439e9a251b3a98dacba73d187b1a1cfa12fc49002862e1fa5cc28a19dd",
-         intel: "89045fd791109844f1fd3f3b8d2aec58e7c500c7c138603cb6256dfa671008e2"
+  version "0.1.27"
+  sha256 arm:   "f6cd6b0f2ad4ddf194b680e075ad86dbbac9de782048dabfb7db3ea4a311f900",
+         intel: "ddf80a135ec1143ed1c1c54bfb6e6c7e12a5630164fe16f55e9d115b30824a36"
 
   url "https://github.com/One-h/pulse-hub/releases/download/v#{version}/Pulse-Hub_#{version}_#{arch}.dmg"
   name "Pulse Hub"
